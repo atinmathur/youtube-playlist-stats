@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Playlist Stats</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h2>Playlist Stats</h2>
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+    <form id="apiForm">
+      <input type="password" id="apiKey" placeholder="Enter API Key" />
+      <button type="button" id="saveApiKey">Save API Key</button>
+    </form>
+    <button id="deleteApiKey" style="display: none">Delete API Key</button>
+    <div id="results">Loading...</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Playlist Stats",
+  "version": "1.0",
+  "description": "Calculate total duration of a YouTube playlist at different speeds",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://www.googleapis.com/*",
+    "https://www.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icons/icon_v3.png"
+    }
+  }
+}
